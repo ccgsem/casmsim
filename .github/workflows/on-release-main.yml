@@ -3,6 +3,12 @@ name: release-main
 on:
   release:
     types: [published]
+  # Run by hand to publish the docs without cutting a release.
+  workflow_dispatch:
+
+# mkdocs gh-deploy pushes the built site to the gh-pages branch.
+permissions:
+  contents: write
 
 jobs:
 
@@ -14,6 +20,11 @@ jobs:
 
       - name: Set up the environment
         uses: ./.github/actions/setup-python-env
+
+      - name: Configure the commit identity for gh-pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Deploy documentation
         run: uv run mkdocs gh-deploy --force
