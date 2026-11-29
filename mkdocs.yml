@@ -1,11 +1,11 @@
 site_name: casmsim
-repo_url: https://github.com/clinejc/casmsim
-site_url: https://clinejc.github.io/casmsim
+repo_url: https://github.com/ccgsem/casmsim
+site_url: https://ccgsem.github.io/casmsim
 site_description: a PA Python framework for implementing agent-based models that simulate the dynamics of a synthetic population
 site_author: Jon C. Cline
 edit_uri: edit/main/docs/
-repo_name: clinejc/casmsim
-copyright: Maintained by <a href="https://clinejc.com">clinejc</a>.
+repo_name: ccgsem/casmsim
+copyright: Copyright &copy; 2025 The MITRE Corporation.
 
 nav:
   - Home: index.md
@@ -41,7 +41,7 @@ theme:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/clinejc/casmsim
+      link: https://github.com/ccgsem/casmsim
     - icon: fontawesome/brands/python
       link: https://pypi.org/project/casmsim
 

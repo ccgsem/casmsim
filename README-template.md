@@ -1,15 +1,15 @@
 # casmsim
 
-[![Release](https://img.shields.io/github/v/release/clinejc/casmsim)](https://img.shields.io/github/v/release/clinejc/casmsim)
-[![Build status](https://img.shields.io/github/actions/workflow/status/clinejc/casmsim/main.yml?branch=main)](https://github.com/clinejc/casmsim/actions/workflows/main.yml?query=branch%3Amain)
-[![codecov](https://codecov.io/gh/clinejc/casmsim/branch/main/graph/badge.svg)](https://codecov.io/gh/clinejc/casmsim)
-[![Commit activity](https://img.shields.io/github/commit-activity/m/clinejc/casmsim)](https://img.shields.io/github/commit-activity/m/clinejc/casmsim)
-[![License](https://img.shields.io/github/license/clinejc/casmsim)](https://img.shields.io/github/license/clinejc/casmsim)
+[![Release](https://img.shields.io/github/v/release/ccgsem/casmsim)](https://img.shields.io/github/v/release/ccgsem/casmsim)
+[![Build status](https://img.shields.io/github/actions/workflow/status/ccgsem/casmsim/main.yml?branch=main)](https://github.com/ccgsem/casmsim/actions/workflows/main.yml?query=branch%3Amain)
+[![codecov](https://codecov.io/gh/ccgsem/casmsim/branch/main/graph/badge.svg)](https://codecov.io/gh/ccgsem/casmsim)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/ccgsem/casmsim)](https://img.shields.io/github/commit-activity/m/ccgsem/casmsim)
+[![License](https://img.shields.io/github/license/ccgsem/casmsim)](https://img.shields.io/github/license/ccgsem/casmsim)
 
 a PA Python framework for implementing agent-based models that simulate the dynamics of a synthetic population
 
-- **Github repository**: <https://github.com/clinejc/casmsim/>
-- **Documentation** <https://clinejc.github.io/casmsim/>
+- **Github repository**: <https://github.com/ccgsem/casmsim/>
+- **Documentation** <https://ccgsem.github.io/casmsim/>
 
 ## Getting started with your project
 
@@ -21,7 +21,7 @@ First, create a repository on GitHub with the same name as this project, and the
 git init -b main
 git add .
 git commit -m "init commit"
-git remote add origin git@github.com:clinejc/casmsim.git
+git remote add origin git@github.com:ccgsem/casmsim.git
 git push -u origin main
 ```
 
