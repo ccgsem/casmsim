@@ -5,7 +5,7 @@ site_description: a PA Python framework for implementing agent-based models that
 site_author: Jon C. Cline
 edit_uri: edit/main/docs/
 repo_name: ccgsem/casmsim
-copyright: Copyright &copy; 2025 The MITRE Corporation.
+copyright: © 2026 The MITRE Corporation
 
 nav:
   - Home: index.md
